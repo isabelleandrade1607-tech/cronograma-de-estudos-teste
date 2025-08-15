@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cronograma Aprofundado para Programador</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f9f9f9;
+      color: #333;
+      margin: 20px;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    header h1 {
+      color: #2c3e50;
+      font-weight: 700;
+    }
+
+    section.month {
+      background-color: #fff;
+      border-left: 6px solid #3498db;
+      padding: 20px 25px;
+      margin-bottom: 20px;
+      border-radius: 6px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    section.month h2 {
+      color: #2980b9;
+      margin-top: 0;
+    }
+
+    section.month ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    section.month ul li {
+      margin-bottom: 6px;
+    }
+
+    .category {
+      font-weight: 700;
+      margin-top: 12px;
+      color: #555;
+    }
+
+    footer {
+      text-align: center;
+      margin-top: 50px;
+      font-size: 0.9em;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        margin: 10px;
+      }
+      section.month {
+        padding: 15px 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Meu Cronograma Aprofundado - Programação</h1>
+    <p>Planejamento mensal detalhado para evolução técnica e prática.</p>
+  </header>
+
+  <main>
+    <section class="month">
+      <h2>🗓️ Mês 1 – Fundamentos da Programação e Lógica Computacional</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Compreender lógica básica e algoritmos.</li>
+        <li>Aprender a programar em uma linguagem simples (Python ou JavaScript).</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Variáveis, tipos de dados (inteiros, floats, strings, booleanos).</li>
+        <li>Estruturas condicionais (<code>if</code>, <code>else</code>, <code>switch</code>).</li>
+        <li>Laços de repetição (<code>for</code>, <code>while</code>).</li>
+        <li>Funções e escopo.</li>
+        <li>Entrada e saída de dados.</li>
+        <li>Conceitos básicos de erro e depuração.</li>
+      </ul>
+      <p class="category">Ferramentas:</p>
+      <ul>
+        <li>Editor de código leve: VS Code, Sublime Text.</li>
+        <li>Interpretador Python ou ambiente Node.js para JavaScript.</li>
+        <li>Plataformas para exercícios: HackerRank, Exercism, Codewars (nível iniciante).</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Calculadora simples.</li>
+        <li>Jogo de adivinhação de números.</li>
+        <li>Conversor de unidades (metros para km, Celsius para Fahrenheit).</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 2 – Algoritmos e Estruturas de Dados Básicas</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Aprender algoritmos clássicos e estruturas essenciais.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Listas, arrays, tuplas e dicionários (ou objetos).</li>
+        <li>Pilhas e filas.</li>
+        <li>Algoritmos de ordenação: Bubble Sort, Selection Sort, Insertion Sort.</li>
+        <li>Busca linear e busca binária.</li>
+        <li>Complexidade computacional básica (O(n), O(log n)).</li>
+      </ul>
+      <p class="category">Ferramentas:</p>
+      <ul>
+        <li>Plataformas para prática: LeetCode, HackerRank.</li>
+        <li>Visualizadores de estruturas (ex: VisuAlgo).</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Implementar as estruturas e algoritmos manualmente.</li>
+        <li>Resolver problemas de ordenação e busca.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 3 – Programação Orientada a Objetos (POO)</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Entender os princípios e aplicar POO para organizar o código.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Classes, objetos, atributos e métodos.</li>
+        <li>Encapsulamento, herança, polimorfismo e abstração.</li>
+        <li>Construtores e destrutores.</li>
+        <li>Interfaces e classes abstratas (conceito básico).</li>
+        <li>Boas práticas para design orientado a objetos.</li>
+      </ul>
+      <p class="category">Ferramentas:</p>
+      <ul>
+        <li>Linguagem com suporte forte a POO: Python, Java, C#.</li>
+        <li>IDE: VS Code, PyCharm, IntelliJ.</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Sistema bancário simples (contas, depósitos, saques).</li>
+        <li>Jogo básico com personagens (objetos) e métodos.</li>
+      </ul>
+    </section>
+
+    <!-- Repetir o mesmo padrão para os outros meses -->
+    
+    <section class="month">
+      <h2>🗓️ Mês 4 – Estruturas de Dados Avançadas e Testes Automatizados</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Aprofundar em estruturas complexas e qualidade de código.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Árvores (binárias, BST).</li>
+        <li>Grafos e suas representações.</li>
+        <li>Hashmaps/dicionários.</li>
+        <li>Noções básicas de algoritmos de grafos (DFS, BFS).</li>
+        <li>Testes unitários (TDD – Test Driven Development).</li>
+        <li>Ferramentas de teste: <code>pytest</code> (Python), <code>Jest</code> (JavaScript).</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Implementar árvore binária e buscas.</li>
+        <li>Escrever testes para funções básicas.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 5 – Fundamentos Web: HTML, CSS e JavaScript Básico</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Construir páginas web estáticas e interativas simples.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>HTML semântico e estrutura básica.</li>
+        <li>CSS (seletores, box model, flexbox, grid).</li>
+        <li>Introdução a JavaScript no navegador.</li>
+        <li>DOM (Document Object Model).</li>
+        <li>Manipulação de eventos e elementos.</li>
+        <li>Ferramentas: Chrome DevTools.</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Página pessoal responsiva.</li>
+        <li>To-do list simples.</li>
+        <li>Formulário com validação básica.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 6 – Framework Front-end Moderno (React.js)</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Aprender a criar interfaces interativas e componentes reutilizáveis.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>JSX, componentes funcionais e de classe.</li>
+        <li>Props, state e ciclo de vida.</li>
+        <li>Hooks (useState, useEffect).</li>
+        <li>Gerenciamento básico de rotas (React Router).</li>
+        <li>Conceitos de SPA (Single Page Application).</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>To-do list com estado complexo.</li>
+        <li>Pequeno blog com múltiplas páginas.</li>
+        <li>Quiz interativo.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 7 – Backend Básico com Node.js/Express ou Python/Flask</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Criar APIs RESTful e entender servidor web.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Servidores HTTP.</li>
+        <li>Roteamento e middlewares.</li>
+        <li>Manipulação de requisições GET, POST, PUT, DELETE.</li>
+        <li>Autenticação simples (sessions, cookies, JWT).</li>
+        <li>Segurança básica (CORS, validação de dados).</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>API CRUD para tarefas.</li>
+        <li>Sistema de login e registro básico.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 8 – Banco de Dados Relacionais e Não-Relacionais</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Aprender a armazenar e consultar dados de forma eficiente.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Modelagem de dados e normalização.</li>
+        <li>SQL básico e avançado (joins, índices, views).</li>
+        <li>Banco de dados NoSQL (MongoDB): documentos e coleções.</li>
+        <li>ORMs (Sequelize, SQLAlchemy, Mongoose).</li>
+        <li>Backup e migrações.</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Sistema de gerenciamento de usuários.</li>
+        <li>Integração do banco com API.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 9 – Integração Front-end e Back-end (Full Stack)</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Construir aplicações completas com comunicação cliente-servidor.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Consumo de APIs com fetch/axios.</li>
+        <li>Autenticação e autorização completas.</li>
+        <li>Deploy básico (Heroku, Vercel, Netlify).</li>
+        <li>Ambiente de desenvolvimento e produção.</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Aplicação de tarefas completa (front + back + banco).</li>
+        <li>Pequeno sistema de reservas ou e-commerce.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 10 – Boas Práticas, Clean Code e Metodologias Ágeis</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Melhorar a qualidade do código e aprender a trabalhar em equipe.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Princípios SOLID.</li>
+        <li>Design patterns comuns.</li>
+        <li>Documentação e comentários efetivos.</li>
+        <li>Git avançado (branches, merge, pull requests).</li>
+        <li>Agile (Scrum, Kanban) e ferramentas (Trello, Jira).</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>Refatoração de projetos antigos.</li>
+        <li>Participação em projetos open source simples.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 11 – Projetos Avançados e Construção do Portfólio</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Consolidar aprendizados e montar portfólio profissional.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Projetos com múltiplas funcionalidades.</li>
+        <li>Testes integrados e end-to-end.</li>
+        <li>Otimização e performance.</li>
+        <li>Design responsivo e acessibilidade.</li>
+      </ul>
+      <p class="category">Projetos Sugeridos:</p>
+      <ul>
+        <li>E-commerce funcional.</li>
+        <li>Dashboard administrativo.</li>
+        <li>Blog com editor de conteúdo.</li>
+      </ul>
+    </section>
+
+    <section class="month">
+      <h2>🗓️ Mês 12 – Preparação para o Mercado de Trabalho</h2>
+      <p class="category">Objetivos:</p>
+      <ul>
+        <li>Preparar para entrevistas técnicas e criar presença digital.</li>
+      </ul>
+      <p class="category">Tópicos Técnicos:</p>
+      <ul>
+        <li>Prática intensiva de algoritmos e estruturas de dados.</li>
+        <li>Simulação de entrevistas técnicas (LeetCode, HackerRank).</li>
+        <li>Melhores práticas para currículo e perfil LinkedIn.</li>
+        <li>Como contribuir em projetos open source.</li>
+        <li>Soft skills: comunicação, trabalho em equipe.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 - Cronograma criado em base de teste</p>
+  </footer>
+
+</body>
+</html>
